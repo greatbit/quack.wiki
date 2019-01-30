@@ -16,13 +16,18 @@ In terms of **QuAck** testsuite is just a pre-set of Filters and Groupings. This
 This gives the flexibility to re-build testsuite trees as many times as you wish. 
 
 ### Execution
+Any list or a tree of testcases could be converted to a test Launch. It represents selected testcases and allow users to mark testcases in current launch as Passed - Failed - Broken or Skipped. 
+
+Users can execute testcases in Launch in parallel without being afraid to interfere with each other. Thanks to the API test Launches could be marked as passed or failed from outside - from external running systems.
 
 ### Projects
 
 
 ## Plugins
-### Tracker integration
+### Tracker Integration
 
 ### Authentication
+
+### External Test Executions
 
 ## API
