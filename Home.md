@@ -1,5 +1,5 @@
 # QuAck
-Quack is a test management system. It allows to store testcases, testsuites, build and execute test runs.
+Quack is a test management system. It allows to store [testcases](https://github.com/azee/quack/wiki/Testcases), [testsuites](https://github.com/azee/quack/wiki/Testsuites), build and [execute test runs](https://github.com/azee/quack/wiki/Execution).
 
 ## Objectives
 ### Testcases
