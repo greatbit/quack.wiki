@@ -23,9 +23,9 @@ Users can execute [testcases](https://github.com/azee/quack/wiki/Testcases) in [
 [Launches](https://github.com/azee/quack/wiki/Execution) could be analysed later on to determine bottlenecks, new testing strategies and measure effectiveness.
 
 ### Projects
-Nearly any business has at least several separated projects with their own teams and life cycles. **QuAck** offers this kind of division. All testcases, testlaunches, testsuites, e.t.c. - they all belong to a single project. 
+Nearly any business has at least several separated [projects](https://github.com/azee/quack/wiki/Projects) with their own teams and life cycles. **QuAck** offers this kind of division. All [testcases](https://github.com/azee/quack/wiki/Testcases), [testlaunches](https://github.com/azee/quack/wiki/Execution), [testsuites](https://github.com/azee/quack/wiki/Testsuites), e.t.c. - they all belong to a single [project](https://github.com/azee/quack/wiki/Projects). 
 
-All entities within a project live separately form others without intersections. Each project can have it's own configuration - including permissions restrictions.  
+All entities within a [project](https://github.com/azee/quack/wiki/Projects) live separately form others without intersections. Each [project](https://github.com/azee/quack/wiki/Projects) can have it's own configuration - including [permissions restrictions](https://github.com/azee/quack/wiki/Security-Model).  
 
 
 ## Plugins
