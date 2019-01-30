@@ -47,5 +47,9 @@ Executors abstraction allows to integrate with external executing systems. Selec
 E.g. it could be a jenkins plugin. It will send request to Jenkins to execute selected list of testcases. Jenkins will be able to update testlaunch status later after execution.
 
 ## Security Model
+Access to the project is granted to groups of users. Authentication provider returns the list of all groups and groups of specific users. It is up to an authentication provider developer what will be used as groups.
+
+Administrator's credentials are set up in a config file. Administrator can create projects and grant permissions to them. 
 
 ## API
+All service is based on REST-api. Everything you can do in UI - you can do in API. And sometimes even more.
