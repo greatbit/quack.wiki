@@ -42,9 +42,9 @@ Authentication system is abstract. You can use existing authentication providers
 E.g. there could be a property or database-based authentication providers, login-though-jira providers, ldap-provider, login-from-your-own-system-providers. You just need to configure the service to use appropriate provider or implement a new one if needed.
 
 ### External Test Executions
-Executors abstraction allows to integrate with external executing systems.
+Executors abstraction allows to integrate with external executing systems. Selected testcases could be requested to be executed outside. Testlaunch object will (or will not) be created so that external systems will be able to update it after execution.
 
-E.g. 
+E.g. it could be a jenkins plugin. It will send request to Jenkins to execute selected list of testcases. Jenkins will be able to update testlaunch status later after execution.
 
 ## Security Model
 
