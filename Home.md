@@ -29,11 +29,22 @@ All entities within a project live separately form others without intersections.
 
 
 ## Plugins
+All external integrations are implemented in a plugguble manner. Which means that you can use a variety of plugins suitable of even customized for your business. 
+ 
 ### Tracker Integration
+Pluggable tracker integration implementation allows to choose the Issue Tracking system you'd like to integrate with.
+
+It could be Jira, Bugzilla or Github. It could be your own internal tracker - you just need to implement corresponding interfaces and configure the service to use your implementation.
 
 ### Authentication
+Authentication system is abstract. You can use existing authentication providers or implement your own. 
+
+E.g. there could be a property or database-based authentication providers, login-though-jira providers, ldap-provider, login-from-your-own-system-providers. You just need to configure the service to use appropriate provider or implement a new one if needed.
 
 ### External Test Executions
+Executors abstraction allows to integrate with external executing systems.
+
+E.g. 
 
 ## Security Model
 
