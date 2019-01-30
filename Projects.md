@@ -9,3 +9,6 @@ There is no limitations of how many projects could be created. Project entities 
 On logging in a user will be asked to select a project he would like to work with. 
 
 Current project could be changed any time by clicking on the list of projects in the header menu or by selecting one on a projects page, available from the same header menu.
+
+All URLs inside the service are build accordingly and contain the project id.
+E.g.: QUACK_DOMAIN/api/{PROJECT_ID}/testcases
