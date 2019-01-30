@@ -15,3 +15,6 @@ All URLs inside the service are build accordingly and contain the project id.
 E.g.: QUACK_DOMAIN/api/{PROJECT_ID}/testcases
 
 ### Settings
+Project settings could be altered by system administrator or any user, who has permissions to update the project (is in one of the groups selected for the project).
+
+Go to "All projects" and click on a "gears" link to access project's configuration.
