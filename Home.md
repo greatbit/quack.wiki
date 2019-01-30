@@ -23,6 +23,9 @@ Users can execute testcases in Launch in parallel without being afraid to interf
 Launches could be analysed later on to determine bottlenecks, new testing strategies and measure effectiveness.
 
 ### Projects
+Nearly any business has at least several separated projects with their own teams and life cycles. **QuAck** offers this kind of division. All testcases, testlaunches, testsuites, e.t.c. - they all belong to a single project. 
+
+All entities within a project live separately form others without intersections. Each project can have it's own configuration - including permissions restrictions.  
 
 
 ## Plugins
@@ -31,5 +34,7 @@ Launches could be analysed later on to determine bottlenecks, new testing strate
 ### Authentication
 
 ### External Test Executions
+
+## Security Model
 
 ## API
