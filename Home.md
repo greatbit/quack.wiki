@@ -32,24 +32,24 @@ All entities within a [project](https://github.com/azee/quack/wiki/Projects) liv
 All external integrations are implemented in a plugguble manner. Which means that you can use a variety of plugins suitable of even customized for your business. 
  
 ### Tracker Integration
-Pluggable tracker integration implementation allows to choose the Issue Tracking system you'd like to integrate with.
+Pluggable [tracker integration](https://github.com/azee/quack/wiki/Tracker-Integration) implementation allows to choose the Issue Tracking system you'd like to integrate with.
 
 It could be Jira, Bugzilla or Github. It could be your own internal tracker - you just need to implement corresponding interfaces and configure the service to use your implementation.
 
 ### Authentication
-Authentication system is abstract. You can use existing authentication providers or implement your own. 
+[Authentication system](https://github.com/azee/quack/wiki/Authentication) is abstract. You can use existing authentication providers or implement your own. 
 
 E.g. there could be a property or database-based authentication providers, login-though-jira providers, ldap-provider, login-from-your-own-system-providers. You just need to configure the service to use appropriate provider or implement a new one if needed.
 
 ### External Test Executions
-Executors abstraction allows to integrate with external executing systems. Selected testcases could be requested to be executed outside. Testlaunch object will (or will not) be created so that external systems will be able to update it after execution.
+[Executors](https://github.com/azee/quack/wiki/External-Test-Executions) abstraction allows to integrate with external executing systems. Selected [testcases](https://github.com/azee/quack/wiki/Testcases) could be requested to be executed outside. [Testlaunch](https://github.com/azee/quack/wiki/Execution) object will (or will not) be created so that external systems will be able to update it after execution.
 
-E.g. it could be a jenkins plugin. It will send request to Jenkins to execute selected list of testcases. Jenkins will be able to update testlaunch status later after execution.
+E.g. it could be a jenkins plugin. It will send request to Jenkins to execute selected list of [testcases](https://github.com/azee/quack/wiki/Testcases). Jenkins will be able to update [testlaunch](https://github.com/azee/quack/wiki/External-Test-Executions) status later after execution.
 
 ## Security Model
-Access to the project is granted to groups of users. Authentication provider returns the list of all groups and groups of specific users. It is up to an authentication provider developer what will be used as groups.
+Access to the project is granted to [groups of users](https://github.com/azee/quack/wiki/Security-Model). [Authentication](https://github.com/azee/quack/wiki/Authentication) provider returns the list of all groups and groups of specific users. It is up to an [Authentication](https://github.com/azee/quack/wiki/Authentication) provider developer what will be used as groups.
 
 Administrator's credentials are set up in a config file. Administrator can create projects and grant permissions to them. 
 
 ## API
-All service is based on REST-api. Everything you can do in UI - you can do in API. And sometimes even more.
+All service is based on [REST-api](https://github.com/azee/quack/wiki/API). Everything you can do in UI - you can do in [API](https://github.com/azee/quack/wiki/API). And sometimes even more.
