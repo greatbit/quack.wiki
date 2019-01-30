@@ -16,11 +16,11 @@ In terms of **QuAck** testsuite is just a pre-set of Filters and Groupings. This
 This gives the flexibility to re-build [testsuite](https://github.com/azee/quack/wiki/Testsuites) trees as many times as you wish. 
 
 ### Execution
-Any list or a tree of testcases could be converted to a test Launch. It represents selected testcases and allow users to mark testcases in current launch as Passed - Failed - Broken or Skipped. 
+Any list or a tree of [testcases](https://github.com/azee/quack/wiki/Testcases) could be converted to a [test Launch](https://github.com/azee/quack/wiki/Execution). It represents selected [testcases](https://github.com/azee/quack/wiki/Testcases) and allow users to mark [testcases](https://github.com/azee/quack/wiki/Testcases) in current launch as Passed - Failed - Broken or Skipped. 
 
-Users can execute testcases in Launch in parallel without being afraid to interfere with each other. Thanks to the API test Launches could be marked as passed or failed from outside - from external running systems.
+Users can execute [testcases](https://github.com/azee/quack/wiki/Testcases) in [Launch](https://github.com/azee/quack/wiki/Execution) in parallel without being afraid to interfere with each other. Thanks to the API test [Launches](https://github.com/azee/quack/wiki/Execution) could be marked as passed or failed from outside - from [external running systems](https://github.com/azee/quack/wiki/External-Test-Executions).
 
-Launches could be analysed later on to determine bottlenecks, new testing strategies and measure effectiveness.
+[Launches](https://github.com/azee/quack/wiki/Execution) could be analysed later on to determine bottlenecks, new testing strategies and measure effectiveness.
 
 ### Projects
 Nearly any business has at least several separated projects with their own teams and life cycles. **QuAck** offers this kind of division. All testcases, testlaunches, testsuites, e.t.c. - they all belong to a single project. 
