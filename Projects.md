@@ -1,3 +1,4 @@
+### Project
 Project is the core of the service. It is the only entity that stands on its own. All other objects are project dependents.
 
 [Testcases](https://github.com/azee/quack/wiki/Testcases), [testssuites](https://github.com/azee/quack/wiki/Testsuites), [testruns](https://github.com/azee/quack/wiki/Execution) - they all are sub-entities of the project belonging to a single one. 
@@ -12,3 +13,5 @@ Current project could be changed any time by clicking on the list of projects in
 
 All URLs inside the service are build accordingly and contain the project id.
 E.g.: QUACK_DOMAIN/api/{PROJECT_ID}/testcases
+
+### Settings
