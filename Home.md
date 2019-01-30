@@ -20,6 +20,8 @@ Any list or a tree of testcases could be converted to a test Launch. It represen
 
 Users can execute testcases in Launch in parallel without being afraid to interfere with each other. Thanks to the API test Launches could be marked as passed or failed from outside - from external running systems.
 
+Launches could be analysed later on to determine bottlenecks, new testing strategies and measure effectiveness.
+
 ### Projects
 
 
