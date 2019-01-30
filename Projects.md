@@ -3,7 +3,7 @@ Project is the core of the service. It is the only entity that stands on its own
 
 [Testcases](https://github.com/azee/quack/wiki/Testcases), [testssuites](https://github.com/azee/quack/wiki/Testsuites), [testruns](https://github.com/azee/quack/wiki/Execution) - they all are sub-entities of the project belonging to a single one. 
 
-A new project could be created by a system administrator only. Administrator grants initial permissions on the project to a group (groups) of users who will be able to update it in the future.
+A new project could be created by a system administrator only. Administrator grants initial [permissions](https://github.com/azee/quack/wiki/Security-Model) on the project to a group (groups) of users who will be able to update it in the future.
 
 There is no limitations of how many projects could be created. Project entities don't have any intersections between objects from another project.
 
