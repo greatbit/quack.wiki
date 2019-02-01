@@ -53,4 +53,4 @@ This section allows users to communicate within a testcase - leave comments and 
 ### Tracker
 ToDo: still in development
 This section allows to link a testCase with an issue in task/bug trakcker, shows the list of related issues. 
-Data and functionality if provided by configured tracker plugin.
+Data and functionality if provided by a configured tracker plugin.
