@@ -39,3 +39,9 @@ It is important to remember - testSuite is just a grouping filter. If you remove
 On the other hand - if you'll create a testcase with corresponding attributes - it will appear in testsute immediately.  
 
 Using testsuites, grouping and filtering - you can create testLaunches. 
+
+### Property
+Properties are just a key-value members of testCase. They are helpful for test automation and external executors.
+
+### Steps and Expectations
+Each step has a description and expectations. At least one of those fields is required to be filled.
