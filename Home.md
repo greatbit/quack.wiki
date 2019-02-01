@@ -8,7 +8,7 @@ As soon as the project gets bigger the more testing should be performed prior to
 In most cases it is important to execute all tests needed. Keeping all [testcases](https://github.com/azee/quack/wiki/Testcases) in a single service becomes essential.
 
 ### Testsuites
-All [testcases](https://github.com/azee/quack/wiki/Testcases)are usually logically grouped in a tree - [testsuites](https://github.com/azee/quack/wiki/Testsuites). In all known test management services initial [testsuite](https://github.com/azee/quack/wiki/Testsuites) tree is immutable. This lack of flexibility may cause team performance issues, analysis and planning hardship.
+All [testcases](https://github.com/azee/quack/wiki/Testcases) are usually logically grouped in a tree - [testsuites](https://github.com/azee/quack/wiki/Testsuites). In all known test management services initial [testsuite](https://github.com/azee/quack/wiki/Testsuites) tree is immutable. This lack of flexibility may cause team performance issues, analysis and planning hardship.
 
 **QuAck** allows to build and save trees of any types out of existing [testcases](https://github.com/azee/quack/wiki/Testcases). It changes the whole idea of [testsuites](https://github.com/azee/quack/wiki/Testsuites).
 
