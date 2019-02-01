@@ -45,3 +45,12 @@ Properties are just a key-value members of testCase. They are helpful for test a
 
 ### Steps and Expectations
 Each step has a description and expectations. At least one of those fields is required to be filled.
+
+### Comments
+ToDo: still in development
+This section allows users to communicate within a testcase - leave comments and express concerns.
+
+### Tracker
+ToDo: still in development
+This section allows to link a testCase with an issue in task/bug trakcker, shows the list of related issues. 
+Data and functionality if provided by configured tracker plugin.
