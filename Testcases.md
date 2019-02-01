@@ -36,4 +36,6 @@ Attributes are also used to filter testcases. E.g. - if we want to see only *nix
 Filters and groupings could be saved - those configurations are called "Test Suites".
 
 It is important to remember - testSuite is just a grouping filter. If you remove or edit a testcase in testSuite - you'll affect the original testcase. Testcases are not being copied to new testSuites.
-On the other hand - if you'll create a testcase with corresponding attributes - it will appear in testsute immediately.   
+On the other hand - if you'll create a testcase with corresponding attributes - it will appear in testsute immediately.  
+
+Using testsuites, grouping and filtering - you can create testLaunches. 
