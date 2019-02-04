@@ -11,7 +11,7 @@ Authentication can be performed via a login-password pair or with a token (for A
 There is a DummyAythProbider available by default. It has a single user configured in config file.
 JiraAuthProvider is in development stage and going to be shipped with the first version of QuAck.
 
-Auth provider is responsible for returning the list of users and user groups - to be able to configure projects permissions.
+Auth provider is responsible for returning the list of users and user groups - to be able to configure [projects permissions](https://github.com/azee/quack/wiki/Security-Model).
 
 ### Session Provider
 Session provider is an abstraction that stores user sessions and user's info by their session ids.
