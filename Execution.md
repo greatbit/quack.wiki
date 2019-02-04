@@ -1,4 +1,4 @@
-# Test Run
+### Test Run
 From the list of testcases - weather it is a grouped list or a [testsuite](https://github.com/azee/quack/wiki/Testsuites) - a user can create a TestRun.
 
 This is what allows users to execute testcases during software test cycle.
