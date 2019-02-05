@@ -1,5 +1,5 @@
 ### API Base
-The back-end is built as a REST-api service. UI is using the API so everything you can do in UI - you can do in API. And even more.
+The back-end is built as a REST-api service. UI is using the API so everything you can do in UI - you can do in API. And even more. Api consumes and produces applicatoin/json.
 
 ### CRUD Model
 Any entity in API could be:
