@@ -46,4 +46,17 @@ and how many items to skip from the beginning: "limit=" .
 E.g., lets find 20 test runs skipping 40 from the beginning with version "1":
 /api/{PROJECT_ID}/testrun?**version**=_1_&**skip**=_40_&**limit**=_20_
 
+### Fields Filter Prefix
+Prefixes could be used for specific requests on text and numeric fields:
+from_NUMERICFIELD=
+
+to_NUMERICFIELD=
+
+like_TEXTFIELD=
+
+E.g. - we want to find all testruns with more than 2 and less than 10 failed tests and a title containing word "fake".
+
+/api/{PROJECT_ID}/testrun?**from_status.failed**=_2_&**to_status.failed**=_40_&**like_title**=_fake_
+ 
+
 
