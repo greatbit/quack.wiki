@@ -34,4 +34,16 @@ When multiple parameters of the same key are provided it will turn into an "OR" 
 
 E.g. - now we want to get all entities of versions "1" OR "2" and owner "user"
 
-/api/{PROJECT_ID}/{ENTITIY_TYPE}?**version**=_1_&**version**=_2_&**owner**=_user  _
+/api/{PROJECT_ID}/{ENTITIY_TYPE}?**version**=_1_&**version**=_2_&**owner**=_user_
+
+### Pagination
+In addition to filters users can specify - 
+
+how many items to return: "skip=" 
+
+and how many items to skip from the beginning: "limit=" .
+
+E.g., lets find 20 test runs skipping 40 from the beginning with version "1":
+/api/{PROJECT_ID}/testrun?**version**=_1_&**skip**=_40_&**limit**=_20_
+
+
