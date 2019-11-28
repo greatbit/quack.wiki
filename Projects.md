@@ -18,3 +18,12 @@ E.g.: QUACK_DOMAIN/api/{PROJECT_ID}/testcases
 Project settings could be altered by system administrator or any user, who has permissions to update the project (is in one of the groups selected for the project).
 
 Go to "All projects" and click on a "gears" link to access project's configuration.
+
+**Allowed Groups**
+Groups of users who have read-write access to the project
+
+**Environments**
+List of default environments used to trigger Launches. This list will be visible in a selector when creating a launch. Multiple environments could be selected for a single Launch. In that case one launch per environment will be created
+
+**Launchers**
+Pre-configured external launch plugins. Configured Launchers will be available to select on Launch creation
