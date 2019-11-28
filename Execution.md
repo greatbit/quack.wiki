@@ -11,7 +11,7 @@ FAILED - actual result don't match expectations
 BROKEN - testcase is broken and needs to be fixed or updated
 SKIPPED - testcase is being skipped within TestRun for some reason
 
-### TestRuns List
+### Launches List
 TestRuns are stored permanently. The data could be used as execution reports for many purposes.
 TestRuns could be filtered (in development) and statistical information could be build according to the filter. This will allow to analyze testruns, find bottlenecks and issues in a software testing life cycle. 
 
